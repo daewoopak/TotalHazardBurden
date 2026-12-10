@@ -1,0 +1,4 @@
+export(thb)
+S3method(print,thb)
+importFrom(stats,pnorm)
+importFrom(stats,uniroot)

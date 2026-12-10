@@ -1,0 +1,25 @@
+Package: TotalHazardBurden
+Version: 0.1.0
+Title: Total Hazard Burden for Treatment Effect Assessment
+Authors@R: c(person("Daewoo", "Pak", email = "dpak@yonsei.ac.kr",
+    role = c("aut", "cre")), person("Song", "Yang",
+    email = "yangso@nhlbi.nih.gov", role = "aut"))
+Description: Total hazard burden is a group-specific, nonparametric measure that
+    summarizes the aggregate accumulation of hazards across multiple
+    time-to-event endpoints over a prespecified time window. It is
+    defined as the sum of the areas under the cumulative hazard curves for
+    the events of interest over this interval. This measure provides an
+    overall summary across multiple endpoints while accommodating
+    competing risks, which may differ across endpoints. The ratio and
+    difference in total hazard burdens between two comparison groups
+    describe group differences on relative and absolute scales,
+    respectively. Extended versions are also available based on specific
+    transformations of the cumulative cause-specific hazards, including
+    forms that are asymptotically equivalent to the total restricted mean
+    survival time and total restricted mean time lost in the absence of
+    competing risks. For methodological details, see Yang et al., Total
+    Hazard Burden for Treatment Effect Assessment Under Competing Risks
+    (manuscript).
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
